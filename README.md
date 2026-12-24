@@ -2,6 +2,12 @@ Clonezilla is a free, open-source partition and disk imaging/cloning program sim
 
 ✨ Core Capabilities & Features
 
+Download last from releases        
+https://github.com/xmncloz/Clonezilla/releases/tag/12
+
+
+
+
 • 💾 Sector-Level Smart Cloning — Uses Partclone to read and save only used blocks on the hard drive, drastically reducing backup image size and cloning time.
 • 🗂️ Broad Filesystem Support — Natively supports Windows (NTFS, FAT12/16/32, exFAT), Linux (ext2/3/4, reiserfs, xfs, jfs, btrfs, f2fs), macOS (HFS+, APFS), FreeBSD (UFS), and VMware (VMFS).
 • 🚀 Multicast Mass Deployment — Clonezilla SE (Server Edition) deploys a single master disk image to 40+ PCs simultaneously over a local network using multicast.
